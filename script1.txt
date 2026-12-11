@@ -1,0 +1,14 @@
+document.getElementById('go').addEventListener('click', () => {blueberry()});
+
+var z = document.getElementById("freesound_community-evil-laugh-89423");
+
+function pauseBlueberry() {
+	z.pause();
+}
+
+function blueberry () {
+ alert('I built this')
+ z.play()
+ setTimeout (blueberry,2000)
+ pauseBlueberry()
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+
+<head>
+	<link rel="stylesheet" href="style.css" />
+	<style>
+		body {
+			background-image: url(https://media.istockphoto.com/id/1372379623/vector/vector-seamless-pattern-with-fresh-blueberries.jpg?s=612x612&w=0&k=20&c=ZL1PuDg-2g20nU17zaJTen_i3oUl05TL9GwEUGfZMCE=)
+		}
+	</style>
+</head>
+
+<body>
+	<h1>10 Blueberry Lane!</h1>
+	<p style="color:#0C3242" ;><strong> Really magical place 👍 </strong></p>
+	<p> </p>
+	<button style="color:12A1DE; background-color:#000000; id="go">Click me</button>
+	<script src="script.js"></script>
+</body>
+
+</html>
+
+<audio controls>
+	<source src="freesound_community-evil-laugh-89423" type="audio/mpeg">
+</audio>
